@@ -1,7 +1,9 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  /* config options here */
   reactStrictMode: true,
+  images: {
+    domains: ['bayut-production.s3.eu-central-1.amazonaws.com','images.unsplash.com'],
+  },
 };
 
-export default nextConfig;
+export default nextConfig; 

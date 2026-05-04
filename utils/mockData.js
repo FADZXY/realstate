@@ -1,0 +1,80 @@
+export const mockProperties = [
+  {
+    id: "1",
+    externalID: "v123",
+    title: "Luxury Penthouse with Skyline View",
+    price: 85000,
+    rentFrequency: "yearly",
+    rooms: 4,
+    baths: 3,
+    area: 2400,
+    isVerified: true,
+    coverPhoto: { url: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1000&q=80" },
+    agency: { logo: { url: "https://images.unsplash.com/photo-1614850523459-c2f4c699c52e?auto=format&fit=crop&w=100&q=80" } }
+  },
+  {
+    id: "2",
+    externalID: "v124",
+    title: "Modern Apartment Next to Metro",
+    price: 45000,
+    rentFrequency: "yearly",
+    rooms: 2,
+    baths: 2,
+    area: 1200,
+    isVerified: true,
+    coverPhoto: { url: "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1000&q=80" },
+    agency: { logo: { url: "https://images.unsplash.com/photo-1614850523459-c2f4c699c52e?auto=format&fit=crop&w=100&q=80" } }
+  },
+  {
+    id: "3",
+    externalID: "v125",
+    title: "Cozy Studio in Tech District",
+    price: 3000,
+    rentFrequency: "monthly",
+    rooms: 1,
+    baths: 1,
+    area: 600,
+    isVerified: false,
+    coverPhoto: { url: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80" },
+    agency: { logo: { url: "https://images.unsplash.com/photo-1614850523459-c2f4c699c52e?auto=format&fit=crop&w=100&q=80" } }
+  },
+  {
+    id: "4",
+    externalID: "v126",
+    title: "Massive Family Villa with Pool",
+    price: 150000,
+    rentFrequency: "yearly",
+    rooms: 6,
+    baths: 5,
+    area: 4500,
+    isVerified: true,
+    coverPhoto: { url: "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1000&q=80" },
+    agency: { logo: { url: "https://images.unsplash.com/photo-1614850523459-c2f4c699c52e?auto=format&fit=crop&w=100&q=80" } }
+  },
+  {
+    id: "5",
+    externalID: "v127",
+    title: "Minimalist Loft Downtown",
+    price: 60000,
+    rentFrequency: "yearly",
+    rooms: 2,
+    baths: 2,
+    area: 1400,
+    isVerified: true,
+    coverPhoto: { url: "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1000&q=80" },
+    agency: { logo: { url: "https://images.unsplash.com/photo-1614850523459-c2f4c699c52e?auto=format&fit=crop&w=100&q=80" } }
+  },
+  {
+    id: "6",
+    externalID: "v128",
+    title: "Suburban Townhouse with Garden",
+    price: 75000,
+    rentFrequency: "yearly",
+    rooms: 3,
+    baths: 3,
+    area: 2100,
+    isVerified: false,
+    coverPhoto: { url: "https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=1000&q=80" },
+    agency: { logo: { url: "https://images.unsplash.com/photo-1614850523459-c2f4c699c52e?auto=format&fit=crop&w=100&q=80" } }
+  }
+];
